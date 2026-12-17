@@ -1,0 +1,17 @@
+numpy
+pandas>=2.2
+pyarrow
+scipy
+scikit-learn
+joblib
+matplotlib
+torch
+huggingface_hub
+jupyterlab
+nbformat
+nbclient
+ipykernel
+fastapi
+uvicorn
+httpx
+sentence-transformers

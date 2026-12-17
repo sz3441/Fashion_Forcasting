@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+joblib
+matplotlib
+torch
+huggingface_hub
+jupyterlab
+sentence-transformers

@@ -1,0 +1,39 @@
+# Python environment
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.pyc
+
+# System and IDE files
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+!data/raw/README.txt
+!data/processed/README.txt
+
+# Training outputs and experimental backups
+results/*
+
+# Model weights and large binary files
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.parquet
+*.safetensors
+
+# Logs and caches
+*.log
+.cache/
